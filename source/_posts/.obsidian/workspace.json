@@ -1,0 +1,335 @@
+{
+  "main": {
+    "id": "91e1d68ac6ded45a",
+    "type": "split",
+    "children": [
+      {
+        "id": "bc12ecfbb45ba9c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a59bbaee5d48ddc9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "images/process-memory-layout.png.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "process-memory-layout.png"
+            }
+          },
+          {
+            "id": "f4503b6582d76a1a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Plans/System Learning.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "System Learning"
+            }
+          },
+          {
+            "id": "7576ffce2dc672b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Music/Blues/blues-chord-connection.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "blues-chord-connection"
+            }
+          },
+          {
+            "id": "6602330edc6b8af7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Music/Blues/blues-comping-rhythm.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "blues-comping-rhythm"
+            }
+          },
+          {
+            "id": "55168d3565e85835",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "推理服务化-Essentials.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "推理服务化-Essentials"
+            }
+          },
+          {
+            "id": "9c10f9e77a9e995c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Plans/System Learning.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "System Learning"
+            }
+          },
+          {
+            "id": "b0b68ebdedf4e8c9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "System/Cuda Basics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Cuda Basics"
+            }
+          },
+          {
+            "id": "43025045d5e84b0d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "System/LLM-Serving.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LLM-Serving"
+            }
+          },
+          {
+            "id": "643d908282fa8f6b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Programming/CPP/C++.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "C++"
+            }
+          },
+          {
+            "id": "309979128d677ed2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "System/PD-Disaggregation.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "PD-Disaggregation"
+            }
+          }
+        ],
+        "currentTab": 9
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "048c2a542b6cff75",
+    "type": "split",
+    "children": [
+      {
+        "id": "d51ae0cb34b4b612",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "347aabf9ebe7d0aa",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3bee9b9f2d2f2943",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3d77495f363c25b5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a29d4862809d1644",
+    "type": "split",
+    "children": [
+      {
+        "id": "a54758396177b0ad",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b456959f2b888ceb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "推理服务化-Essentials.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 推理服务化-Essentials"
+            }
+          },
+          {
+            "id": "21531419b82f5304",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "推理服务化-Essentials.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 推理服务化-Essentials"
+            }
+          },
+          {
+            "id": "4bb02b4e50f69715",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "71e7e6ad80db8ad0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "推理服务化-Essentials.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 推理服务化-Essentials"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "markdown-importer:Open format converter": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "309979128d677ed2",
+  "lastOpenFiles": [
+    "System/Cuda Basics.md",
+    "System/Flash Attention.md",
+    "System/LLM-Serving.md",
+    "System/MHA with KV-Cache.md",
+    "System/Paged Attention.md",
+    "System/PD-Disaggregation.md",
+    "System/Speculative Decoding.md",
+    "2025-06-18.md",
+    "Programming/CPP/compile.md",
+    "Programming/CPP/C++.md",
+    "Programming/CPP/C++ on Linux.md",
+    "Programming/CPP/cliche.md",
+    "Programming/CPP",
+    "Programming",
+    "Music/Blues/blues-chord-connection.md",
+    "推理服务化-Essentials.md",
+    "audio",
+    "数据并行-LLM-Basics.md",
+    "System",
+    "hello-world.md",
+    "Music/Fundamentals.md",
+    "Music/Blues/blues-licks-cliche.md",
+    "Music/Blues/blues-comping-rhythm.md",
+    "Music/Blues.md",
+    "Music/Blues",
+    "Plans/System Learning.md",
+    "Music/Untitled.canvas",
+    "Music",
+    "images/process-memory-layout.png.md",
+    "career-summary.md",
+    "raft.md",
+    "Plans",
+    "images"
+  ]
+}
